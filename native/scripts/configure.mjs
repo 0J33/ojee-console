@@ -31,7 +31,7 @@ if (!origin) {
   Set NATIVE_ORIGIN to the address the PHONE will use to reach the console —
   a tailnet hostname or 100.x address, not localhost:
 
-      NATIVE_ORIGIN=http://ojee-hp-zorin:8080  npm run configure
+      NATIVE_ORIGIN=http://100.117.98.52:8080  npm run configure
 
   or put it in native/.env. PUBLIC_ORIGIN from the console's own .env is
   used as a fallback, but only if it is reachable from the phone.

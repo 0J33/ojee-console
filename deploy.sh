@@ -11,7 +11,7 @@
 # and hence the backup this script refreshes before it syncs anything.
 set -euo pipefail
 
-HOST="${CONSOLE_HOST:-ojee@ojee-hp-zorin}"
+HOST="${CONSOLE_HOST:-ojee@100.117.98.52}"
 DEST="${CONSOLE_DEST:-~/stack/console/}"
 
 echo "→ backing up the live config"

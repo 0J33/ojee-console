@@ -3,7 +3,7 @@
   "appName": "console",
   "webDir": "www",
   "server": {
-    "url": "http://ojee-hp-zorin:8080",
+    "url": "http://100.117.98.52:8080",
     "cleartext": true,
     "errorPath": "offline.html"
   },
