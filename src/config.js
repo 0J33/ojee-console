@@ -43,7 +43,7 @@ const DEFAULT_BRANDING = {
 };
 
 /** Home, Peripherals, Network, Claude, then the machines one by one. */
-const DEFAULT_OVERVIEW_ORDER = ['home', 'peripherals', 'router', 'agent', 'fleet:loq', 'fleet:hp', 'fleet:disinteg'];
+const DEFAULT_OVERVIEW_ORDER = ['home', 'peripherals', 'router', 'agent', 'fleet:loq', 'fleet:pavilion', 'fleet:prodesk', 'fleet:disinteg'];
 
 export function loadConfig() {
   const file = env('CONSOLE_CONFIG', join(ROOT, 'config', 'console.json'));

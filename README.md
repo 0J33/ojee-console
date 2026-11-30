@@ -181,7 +181,7 @@ GET /{id}/api/summary
              "status": "err", "min": 0, "max": 100, "unit": "°", "cap": "max 98" },
 
   // 2026-11 — optional: one row per thing instead of one per module
-  // (Machines: LOQ, HP, disinteg). Each takes the same fields as above plus
+  // (Machines: LOQ, pavilion, prodesk, disinteg). Each takes the same fields as above plus
   // name, icon (i-*), tag, view (where the row links).
   "rows": [ { "name": "LOQ", "icon": "i-laptop", "tag": "Linux", "status": "err",
               "statusText": "Running hot", "view": "hosts", "metrics": [...], "spark": {...} } ],
@@ -227,7 +227,7 @@ quietly and never raised as an alert).
 At the top level, `"overviewOrder"` sets the order of the overview's Systems
 rows: module ids, or `module:row` for a module that reports one row per thing
 (`"fleet:loq"`). Default: `["home", "peripherals", "router", "agent",
-"fleet:loq", "fleet:hp", "fleet:disinteg"]`. Rows it does not name follow, in
+"fleet:loq", "fleet:pavilion", "fleet:prodesk", "fleet:disinteg"]`. Rows it does not name follow, in
 nav order. The nav, ⌘K and the Settings alert table keep the `modules` order.
 
 ### Modules that guard their own API

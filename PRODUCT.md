@@ -21,7 +21,7 @@ Local control, no cloud. It runs on the owner's own hardware, is reachable only 
 ## Operating Context
 
 - Glanced at from a desk (1920×1080), a portrait monitor (1080×1920) and a phone (390 wide); dark is the usual setting, light is used in daylight.
-- Modules: Machines (LOQ, HP, disinteg — hosts, services, screen/shell/files), Claude (sessions, accounts), Network (5G router), Home (the AC), Peripherals (mouse, keyboard, headphones; served from the LOQ, so it is offline whenever the laptop sleeps).
+- Modules: Machines (LOQ, pavilion, prodesk, disinteg — hosts, services, screen/shell/files), Claude (sessions, accounts), Network (5G router), Home (the AC), Peripherals (mouse, keyboard, headphones; served from the LOQ, so it is offline whenever the laptop sleeps).
 
 ## Capabilities and Constraints
 

@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Deploy the console to the HP box.
+# Deploy the console to pavilion.
 #
 # The one thing this script exists for: config/ is NOT synced.
 #
