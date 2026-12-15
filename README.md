@@ -8,6 +8,22 @@ modules are actually up**. Everything you look at comes from a module.
 
 ---
 
+## The ojee family
+
+The console is the hub; everything else is its own repo.
+
+| Repo | What it is |
+|---|---|
+| [ojee-console](https://github.com/0J33/ojee-console) | This shell: auth, chrome, routing and module health |
+| [ojee-ui](https://github.com/0J33/ojee-ui) | The design system every module and the shell are drawn with |
+| [ojee-fleet](https://github.com/0J33/ojee-fleet) | Module: every machine I own on one page, read from what each host already exposes |
+| [ojee-agent](https://github.com/0J33/ojee-agent) | Module: host stats, container control and a Claude Code agent surface |
+| [ojee-remote](https://github.com/0J33/ojee-remote) | Module: browser remote desktop over the tailnet, multi-monitor |
+| [ojee-home](https://github.com/0J33/ojee-home) | Module: local device control, including the reverse-engineered Haier AC protocol |
+| [ojee-loq](https://github.com/0J33/ojee-loq) | Hardware control centre for Lenovo LOQ laptops on Linux, also mounted as a module |
+
+---
+
 ## Auth: three gates
 
 ```
